@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Almanca A1 | Türkçe Açıklamalı Almanca Öğren</title>
+  <meta name="description" content="A1 seviyesi için Türkçe açıklamalı Almanca: günün kelimesi, fiil çekimleri, ayrılabilir fiiller ve der/die/das.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="flag"><i></i><i></i><i></i></span>Almanca<strong>A1</strong></a>
+      <nav class="nav">
+        <a href="index.html" class="active">Ana Sayfa</a>
+        <a href="fiiller.html">Fiiller</a>
+        <a href="ayrilabilir-fiiller.html">Ayrılabilir Fiiller</a>
+        <a href="der-die-das.html">Der · Die · Das</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- GÜNÜN KELİMESİ -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-date" id="bugun"></p>
+        <div class="wotd-card">
+          <span class="wotd-label">Günün Kelimesi</span>
+          <div class="wotd-main">
+            <div class="wotd-word">
+              <span class="article" id="gk-artikel"></span>
+              <span id="gk-de"></span>
+              <button class="speak" id="gk-dinle" title="Dinle" aria-label="Kelimeyi dinle">🔊</button>
+            </div>
+            <span class="wotd-arrow">→</span>
+            <div class="wotd-tr" id="gk-tr"></div>
+          </div>
+          <div class="wotd-example">
+            <p class="ex-de" id="gk-ornek-de"></p>
+            <p class="ex-tr" id="gk-ornek-tr"></p>
+          </div>
+          <p class="wotd-note">Her gün yeni bir kelime! Yarın tekrar gel. 🙂</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATEGORİLER -->
+    <section class="container section">
+      <h2 class="section-title">Ne öğrenmek istersin?</h2>
+      <div class="cards">
+        <a href="fiiller.html" class="cat-card">
+          <span class="cat-icon">🏃</span>
+          <h3>Fiiller</h3>
+          <p>Düzenli ve düzensiz fiiller, kişi zamirlerine göre çekimler, modal fiiller ve Perfekt.</p>
+          <p class="count" style="margin:8px 0 0" id="sayi-fiil"></p>
+        </a>
+        <a href="ayrilabilir-fiiller.html" class="cat-card">
+          <span class="cat-icon">✂️</span>
+          <h3>Ayrılabilir Fiiller</h3>
+          <p>aufstehen, einkaufen, anrufen… Ön ek cümlenin sonuna gider!</p>
+          <p class="count" style="margin:8px 0 0" id="sayi-ayr"></p>
+        </a>
+        <a href="der-die-das.html" class="cat-card">
+          <span class="cat-icon">🎨</span>
+          <h3>Der · Die · Das</h3>
+          <p>Artikel kuralları, çoğul, artikel tablosu, oyun ve temalara ayrılmış kelime listesi.</p>
+          <p class="count" style="margin:8px 0 0" id="sayi-isim"></p>
+        </a>
+      </div>
+    </section>
+
+    <!-- FİİL ÖRNEKLERİ -->
+    <section class="container section">
+      <h2 class="section-title">Fiillerden örnekler</h2>
+      <p class="section-desc">Düzenli, düzensiz ve modal fiil örnekleri. <a href="fiiller.html" class="prefix"><b>Tüm fiiller →</b></a></p>
+      <div class="verb-grid" id="fiil-onizleme"></div>
+    </section>
+
+    <!-- AYRILABİLİR + DER DIE DAS -->
+    <section class="container section grid-2">
+      <div class="info-card">
+        <h3>✂️ Ayrılabilir fiil örneği</h3>
+        <p class="verb-name"><span class="prefix">auf</span>stehen <span class="muted">= kalkmak (yataktan)</span></p>
+        <div class="structure">
+          <span class="slot">Ich</span><span class="slot verb">stehe</span><span class="slot">um 7 Uhr</span><span class="slot pre">auf</span>
+        </div>
+        <p class="ex-tr">Saat 7'de kalkıyorum.</p>
+        <p class="tip">💡 Çekimli fiil 2. sıraya, ön ek (<b>auf</b>) cümlenin en sonuna gider. <a href="ayrilabilir-fiiller.html" class="prefix"><b>Devamı →</b></a></p>
+      </div>
+      <div class="info-card">
+        <h3>🎨 Der · Die · Das örneği</h3>
+        <ul class="rule-list">
+          <li><b><span class="article der">der</span> Mann</b><span>adam (eril)</span></li>
+          <li><b><span class="article die">die</span> Frau</b><span>kadın (dişil)</span></li>
+          <li><b><span class="article das">das</span> Kind</b><span>çocuk (nötr)</span></li>
+        </ul>
+        <p class="tip">💡 <b>-ung, -heit, -keit</b> ile biten kelimeler hep <span class="article die">die</span> olur. <a href="der-die-das.html" class="prefix"><b>Devamı →</b></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>Almanca A1 · Türkçe konuşanlar için ücretsiz Almanca kaynağı</p></div>
+  </footer>
+
+  <script src="js/ortak.js"></script>
+  <script src="veri/gunun-kelimeleri.js"></script>
+  <script src="veri/fiiller.js"></script>
+  <script src="veri/ayrilabilir-fiiller.js"></script>
+  <script src="veri/isimler.js"></script>
+  <script src="js/ana-sayfa.js"></script>
+</body>
+</html>
